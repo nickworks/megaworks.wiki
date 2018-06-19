@@ -1,0 +1,3 @@
+To keep our users safe, we want all data to be encrypted, so we use an SSL certificate on our site.
+
+The certificate must be renewed every 90 days. It is NOT in the source code, and must be set up by a site admin (Nick). Since we are currently hosted on MediaTemple, refer to [this article](https://mediatemple.net/community/products/grid/208603976/install-a-let's-encrypt-ssl) for step-by-step instructions.
